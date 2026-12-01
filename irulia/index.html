@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irulia: EPUB Reader for iPhone Duo</title>
+<meta name="description" content="Irulia is an EPUB reader made for iPhone Duo. Open it and you get two facing pages across the hinge; close it and the cover is on the outside.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --bg: #16181e; --panel: #20232c; --line: #343846; --text: #f3ead6; --muted: #b6ad98;
+          --clay: #c96a4a; --gold: #e2c88f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--gold); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 28px 0; display: flex; align-items: center; gap: 12px; }
+  header img { width: 40px; height: 40px; border-radius: 10px; }
+  header b { letter-spacing: .32em; font-size: 15px; color: var(--gold); }
+  .hero { display: grid; grid-template-columns: .9fr 1.1fr; gap: 44px; align-items: center; padding: 24px 0 64px; }
+  h1, h2 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; }
+  h1 { font-size: clamp(38px, 6vw, 60px); line-height: 1.05; margin: 0 0 18px; letter-spacing: -.01em; text-wrap: balance; }
+  h2 { font-size: 31px; margin: 0 0 8px; }
+  .lead { font-size: 21px; color: var(--muted); margin: 0 0 28px; max-width: 34ch; }
+  .hero img { width: 100%; border-radius: 18px; border: 1px solid var(--line); justify-self: center;
+              box-shadow: 0 30px 80px rgba(0, 0, 0, .5); }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+  .button { display: inline-flex; flex-direction: column; padding: 12px 20px; border-radius: 14px;
+            text-decoration: none; font-weight: 600; border: 1px solid var(--line); background: var(--panel); color: var(--text); }
+  .button small { font-weight: 400; color: var(--muted); font-size: 13px; }
+  .button.primary { background: linear-gradient(135deg, var(--clay), #a94f33); color: #fff7ea; border: 0; }
+  .button.primary small { color: #f6dcc9; }
+  .button[aria-disabled] { opacity: .75; pointer-events: none; }
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
+  ol.steps { counter-reset: s; list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  ol.steps li { counter-increment: s; background: var(--panel); border: 1px solid var(--line); border-radius: 16px;
+                padding: 18px 20px 18px 62px; position: relative; color: var(--muted); }
+  ol.steps li b { color: var(--text); }
+  ol.steps li::before { content: counter(s); position: absolute; left: 18px; top: 16px; width: 30px; height: 30px;
+                border-radius: 50%; display: grid; place-items: center; font-weight: 700; color: #fff7ea;
+                background: var(--clay); }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; align-items: start; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; }
+  .shots figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; }
+  footer { padding: 36px 0 60px; color: var(--muted); font-size: 15px; border-top: 1px solid var(--line); }
+  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .lead { max-width: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="img/icon.png" alt=""><b>IRULIA</b></header>
+
+  <div class="hero">
+    <div>
+      <h1>Open it like a book.</h1>
+      <p class="lead">Irulia is a reader for iPhone Duo. Open the phone and you have two facing pages across the hinge. Close it and the cover is on the outside.</p>
+      <div class="buttons">
+        <a class="button primary" aria-disabled="true" href="#">Irulia for iPhone Duo<small>Coming to the App Store</small></a>
+      </div>
+    </div>
+    <img src="img/spread.jpg" alt="Irulia showing two facing pages of Frankenstein, with the fold of the phone as the book's spine">
+  </div>
+
+  <section>
+    <h2>Bring your own books</h2>
+    <p class="sub">Irulia reads EPUB files you already have. There is no store and no account.</p>
+    <ol class="steps">
+      <li><b>By cable.</b> Connect the iPhone to a Mac, select it in Finder, open the Files tab and drag EPUB files onto Irulia. On Windows, use File Sharing in the Apple Devices app.</li>
+      <li><b>From Files or iCloud Drive.</b> Tap + in the library and choose one or more EPUB files.</li>
+      <li><b>From another app.</b> Share or AirDrop an EPUB to the iPhone and choose Irulia.</li>
+    </ol>
+    <p class="sub" style="margin:18px 0 0">Irulia opens EPUB files without copy protection. Books bought with DRM can't be read in it.</p>
+  </section>
+
+  <section>
+    <h2>Made for the fold</h2>
+    <p class="sub">The hinge is the spine.</p>
+    <div class="grid">
+      <div class="card"><h3>Two facing pages</h3><p>Hold the open phone sideways and the book lies across both halves of the screen, one page on each side of the fold.</p></div>
+      <div class="card"><h3>Pages that turn</h3><p>Drag a page and it lifts and follows your finger across the spine. Let go and it falls one way or the other.</p></div>
+      <div class="card"><h3>The cover when closed</h3><p>Fold the phone shut and the outer screen shows the book's cover. Tap it to keep reading there, at the same place.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The page, your way</h2>
+    <p class="sub">Paper, type and space are all adjustable, and the page updates as you change them.</p>
+    <div class="grid">
+      <div class="card"><h3>Paper and ink</h3><p>Six page colours from white paper to night, with a choice of paper grain.</p></div>
+      <div class="card"><h3>Type</h3><p>Thirteen typefaces or the book's own, with text size, line spacing, margins, justification and hyphenation.</p></div>
+      <div class="card"><h3>Highlights and bookmarks</h3><p>Mark a passage or a page, then find them all in one list and jump straight back.</p></div>
+      <div class="card"><h3>A tidier text</h3><p>Stray symbols left behind by file conversion are cleaned up when a book is added. Your original file is not changed.</p></div>
+      <div class="card"><h3>A shelf you can arrange</h3><p>Make your own lists, group books by series, sort by title, author, date or your rating.</p></div>
+      <div class="card"><h3>Classics included</h3><p>28 classic books come with the app, from Pride and Prejudice to War and Peace, in the public-domain editions of Standard Ebooks.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Yours alone</h2>
+    <p class="sub">No account. No ads. Nothing leaves the phone.</p>
+    <div class="grid">
+      <div class="card"><h3>Nothing collected</h3><p>Irulia has no analytics and makes no network connections of its own.</p></div>
+      <div class="card"><h3>Everything on the device</h3><p>Your books, your place in them, your highlights and your ratings are kept on the iPhone.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>A closer look</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="shots">
+      <figure><img src="img/library.jpg" alt="The library, a grid of book covers with filters for reading, finished and custom lists"><figcaption>The library</figcaption></figure>
+      <figure><img src="img/appearance.jpg" alt="The appearance panel over an open book, with page colours, paper texture and typefaces"><figcaption>Page colour, paper and type</figcaption></figure>
+      <figure><img src="img/cover.jpg" alt="The outer screen of the closed phone showing the cover of Frankenstein"><figcaption>The cover on the closed phone</figcaption></figure>
+    </div>
+  </section>
+
+  <footer>
+    Needs an iPhone Duo on iOS 27.1 or later.
+    The included books are <a href="https://standardebooks.org">Standard Ebooks</a> editions, which are dedicated to the public domain.
+    <br><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="../#apps">More apps by Dean Tessone</a>
+  </footer>
+</div>
+</body>
+</html>
